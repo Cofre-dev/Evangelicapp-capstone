@@ -24,6 +24,16 @@ en cuadernos o Excel sin auditoría, y no tener un registro digital confiable de
 datos que existen hoy (iglesias, movimientos, integrantes) son datos de demo/prueba, no una
 iglesia real operando en producción.
 
+## Estructura del repositorio
+
+| Carpeta | Contenido |
+|---|---|
+| [`backend/`](./backend) | API NestJS (copia del repositorio de origen) |
+| [`frontend/`](./frontend) | Aplicación web Next.js (copia del repositorio de origen) |
+| [`tesis/`](./tesis) | Documentación Scrum del Proyecto APT: definición, sprints 1 a 5, Daily, cierre y presentaciones |
+| [`Fase 2/`](./Fase%202) | Evidencias de la Fase 2 (individuales, grupales y del proyecto) |
+| [`Fase 3/`](./Fase%203) | Presentación final del proyecto para la defensa ante la comisión |
+
 ## Tecnologías utilizadas
 
 | Categoría | Tecnología |
