@@ -55,14 +55,17 @@ iglesia real operando en producción.
 
 | Integrante | Rol |
 |---|---|
-| Matías Cofré | Desarrollador Full Stack (Backend, Frontend, Base de Datos e Infraestructura/DevOps) — único integrante del proyecto |
+| Persona 1 | Product Owner: prioriza el Product Backlog y acepta las historias de usuario |
+| Persona 2 | Scrum Master: facilita las ceremonias y ayuda a resolver los impedimentos |
+| Matías Cofré | Developer: único desarrollador del proyecto (Backend, Frontend, Base de Datos e Infraestructura/DevOps) |
 
 ## Metodología de trabajo
 
-**Scrum**, adaptado a un equipo de un solo integrante: el trabajo se organiza en iteraciones
-sobre un backlog priorizado de funcionalidades, con revisión y reordenamiento de prioridades al
-cierre de cada iteración. Al no haber más integrantes, los roles de Product Owner, Scrum Master y
-Development Team los asume la misma persona.
+**Scrum**, con cada rol asumido por una persona distinta: Persona 1 como Product Owner, Persona 2
+como Scrum Master y Matías Cofré como Developer, a cargo de todo el desarrollo. El trabajo se
+organizó en 5 sprints de 2 semanas sobre un Product Backlog priorizado, con Daily, Sprint Review y
+Retrospectiva al cierre de cada sprint. La documentación Scrum completa está en
+[`tesis/`](./tesis).
 
 ## Arquitectura de la solución
 
