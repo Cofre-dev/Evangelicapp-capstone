@@ -2431,3 +2431,14 @@ del backend ya incluye `https://app.evangelicapp.cl` y ya **no** acepta el Origi
 todavía se construye con `NEXT_PUBLIC_API_URL = https://evangelicapp-backend.onrender.com`;
 cambiarlo a `https://api.evangelicapp.cl` en Cloudflare Workers Builds y redeploy, más limpieza
 de menciones al Worker en las docs de ese repo.
+
+## [2026-12-12 — sábado] Pruebas de carga, funcionales y de seguridad con Grafana k6
+
+**Cambios:** nueva carpeta `k6/` y scripts `k6:entorno` y `k6` en `package.json`. No cambió el código de la aplicación.
+
+**Resultado (3 corridas express, entorno local):** 100 % de verificaciones correctas, 0 errores 5xx y 0 datos cruzados entre
+iglesias. La latencia no cumple las metas de login ni de pico; la de carga se cumplió en 1 de 3. Sin fallos hasta 200 usuarios.
+
+**Alcance:** se probó la versión de desarrollo del backend, posterior a esta copia. Detalle en `k6/README.md`.
+
+**Para qué:** evidencia de pruebas para la defensa del 12-12-2026.

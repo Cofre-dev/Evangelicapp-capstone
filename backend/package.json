@@ -14,6 +14,8 @@
     "lint:ci": "eslint \"{src,test}/**/*.ts\"",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
     "test": "jest",
+    "k6:entorno": "node k6/entorno/levantar.mjs",
+    "k6": "node k6/correr.mjs",
     "prisma:seed": "ts-node prisma/seed.ts",
     "create:superadmin": "ts-node scripts/create-super-admin.ts",
     "migrate:uploads": "ts-node scripts/migrate-uploads-to-supabase.ts"

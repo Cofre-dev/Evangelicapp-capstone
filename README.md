@@ -32,7 +32,7 @@ iglesia real operando en producción.
 | [`frontend/`](./frontend) | Aplicación web Next.js (copia del repositorio de origen) |
 | [`tesis/`](./tesis) | Documentación Scrum del Proyecto APT: definición, sprints 1 a 5, Daily, cierre y presentaciones |
 | [`Fase 2/`](./Fase%202) | Evidencias de la Fase 2 (individuales, grupales y del proyecto) |
-| [`Fase 3/`](./Fase%203) | Presentación final del proyecto para la defensa ante la comisión |
+| [`Fase 3/`](./Fase%203) | Presentación final para la defensa ante la comisión, lámina e informes de las pruebas con k6 |
 
 ## Tecnologías utilizadas
 
@@ -47,7 +47,7 @@ iglesia real operando en producción.
 | Tiempo real | Supabase Realtime (WebSocket) |
 | Cloud / Hosting | Supabase (base de datos + Auth + Storage + Realtime), [Render](https://render.com/) (API backend), [Cloudflare](https://developers.cloudflare.com/) vía OpenNext (frontend) |
 | Email / WhatsApp | Nodemailer / [Resend](https://resend.com/), Meta WhatsApp Business Cloud API |
-| Testing | Jest + ts-jest |
+| Testing | Jest + ts-jest, [Grafana k6](https://k6.io/) (ver [`backend/k6/`](./backend/k6)) |
 | CI | GitHub Actions |
 | Contenedores | Docker + Docker Compose |
 
